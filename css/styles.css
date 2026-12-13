@@ -58,8 +58,8 @@ a:hover { color: var(--rojo-tinta); }
 .contenedor { max-width: var(--ancho); margin: 0 auto; padding-inline: var(--margen); }
 
 /* Títulos */
-.display { font-family: var(--display); font-weight: 400; line-height: 0.95; letter-spacing: -0.01em; margin: 0; }
-h1.display { font-size: clamp(46px, 8.4vw, 116px); line-height: 0.92; }
+.display { font-family: var(--display); font-weight: 400; line-height: 1.04; letter-spacing: -0.01em; margin: 0; }
+h1.display { font-size: clamp(46px, 8.4vw, 116px); line-height: 1.02; }
 h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 .antetitulo { margin: 0 0 18px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rojo-tinta); }
 .oscuro .antetitulo { color: var(--rojo-claro); }
@@ -159,7 +159,7 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 /* Contacto */
 .contacto .contenedor { display: flex; flex-wrap: wrap; gap: 48px 80px; }
 .contacto .intro { flex: 1 1 380px; }
-.contacto .intro .display { font-size: clamp(52px, 8vw, 112px); line-height: 0.9; margin-bottom: 44px; }
+.contacto .intro .display { font-size: clamp(52px, 8vw, 112px); line-height: 1.02; margin-bottom: 44px; }
 .contacto .directo { display: flex; flex-direction: column; gap: 10px; font-size: 20px; font-weight: 700; }
 .contacto .directo a { color: #fff; }
 .formulario { flex: 1 1 420px; display: grid; gap: 18px; }
@@ -243,3 +243,11 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 /* Palabras clave: en rojo y algo más gruesas */
 mark { background: none; color: var(--rojo-tinta); font-weight: 600; }
 .oscuro mark { color: var(--rojo-claro); }
+
+/* Móvil: menú en una sola línea y enlaces del pie más fáciles de tocar */
+@media (max-width: 520px) {
+  .menu { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 0; }
+  .menu a { padding: 10px 6px; font-size: 14px; white-space: nowrap; }
+  .pie ul a { display: inline-block; padding-block: 10px; }
+}
+@media (max-width: 350px) { .menu a { font-size: 12.5px; padding: 10px 3px; } }
