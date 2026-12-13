@@ -28,9 +28,9 @@
   // 1. Las bandas suben una tras otra
   bandas.forEach(function (b, i) {
     anima(b, [{ transform: 'translateY(calc(100% + 80px))' }, { transform: 'translateY(0)' }],
-      { duration: 650, delay: i * 220, easing: subir, fill: 'both' });
+      { duration: 480, delay: i * 820, easing: subir, fill: 'both' });
   });
-  var tSello = bandas.length * 220 + 380;
+  var tSello = (bandas.length - 1) * 820 + 330;
 
   // 2. El sello cae y estampa
   anima(sello, [
@@ -45,7 +45,7 @@
 
 
   // 3. Salida: el sello vuela al logo y las bandas se van hacia arriba
-  var tSalida = tSello + 1050;
+  var tSalida = tSello + 950;
   setTimeout(function () {
     if (acabado) return;
     if (logo) {

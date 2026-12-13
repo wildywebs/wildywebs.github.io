@@ -217,11 +217,10 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 @keyframes ondea { to { transform: translateX(-50%); } }
 @keyframes ondea-abajo { from { transform: scaleY(-1); } to { transform: scaleY(-1) translateX(-50%); } }
 .banda .palabra {
-  position: absolute; top: 5vh; left: 0; margin: 0; white-space: nowrap;
-  font-family: var(--display); font-size: clamp(72px, 21vh, 230px); line-height: 1;
-  animation: desliza 18s linear infinite;
+  position: absolute; left: 0; right: 0; top: 50%; margin: 0; transform: translateY(-50%);
+  text-align: center; white-space: nowrap;
+  font-family: var(--display); font-size: min(12.5vw, 20vh); line-height: 1;
 }
-.banda:nth-child(even) .palabra { animation-direction: reverse; }
 @keyframes desliza { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .banda.b-rojo { background: var(--rojo); color: var(--rojo); }
 .banda.b-rojo .palabra { color: var(--crema); }
