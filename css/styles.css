@@ -208,7 +208,8 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 /* ---------- Intro de portada ---------- */
 .intro-portada { display: none; }
 .con-intro body { overflow: hidden; }
-.con-intro .intro-portada { display: block; position: fixed; inset: 0; z-index: 100; overflow: hidden; cursor: pointer; }
+.con-intro .intro-portada { display: block; position: fixed; inset: 0; z-index: 100; overflow: hidden; cursor: pointer; background: var(--crema); }
+.intro-portada.saliendo { background: transparent; }
 .con-intro .cabecera .marca img { visibility: hidden; }
 .banda { position: absolute; inset: 0; transform: translateY(calc(100% + 80px)); }
 .banda .cresta { position: absolute; left: 0; width: 200%; max-width: none; height: 60px; animation: ondea 3.2s linear infinite; }

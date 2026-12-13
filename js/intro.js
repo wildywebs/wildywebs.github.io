@@ -48,6 +48,7 @@
   var tSalida = tSello + 950;
   setTimeout(function () {
     if (acabado) return;
+    intro.classList.add('saliendo');
     if (logo) {
       var r = logo.getBoundingClientRect(), s = sello.getBoundingClientRect();
       var dx = r.left + r.width / 2 - (s.left + s.width / 2);
