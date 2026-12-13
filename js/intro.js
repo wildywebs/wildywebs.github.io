@@ -28,24 +28,21 @@
   // 1. Las bandas suben una tras otra
   bandas.forEach(function (b, i) {
     anima(b, [{ transform: 'translateY(calc(100% + 80px))' }, { transform: 'translateY(0)' }],
-      { duration: 650, delay: i * 170, easing: subir, fill: 'both' });
+      { duration: 650, delay: i * 220, easing: subir, fill: 'both' });
   });
-  var tSello = bandas.length * 170 + 380;
+  var tSello = bandas.length * 220 + 380;
 
   // 2. El sello cae y estampa
   anima(sello, [
-    { transform: 'translate(-50%,-50%) scale(3.2) rotate(-120deg)', opacity: 0 },
+    { transform: 'translate(-50%,-50%) scale(1.8) rotate(-60deg)', opacity: 0 },
     { transform: 'translate(-50%,-50%) scale(.92) rotate(4deg)', opacity: 1, offset: .8 },
     { transform: 'translate(-50%,-50%) scale(1) rotate(0)', opacity: 1 }
-  ], { duration: 420, delay: tSello, easing: 'cubic-bezier(.55,0,.9,.4)', fill: 'both' });
+  ], { duration: 520, delay: tSello, easing: 'cubic-bezier(.4,0,.6,1)', fill: 'both' });
   anima(anillo, [
-    { transform: 'translate(-50%,-50%) scale(.7)', opacity: 1 },
-    { transform: 'translate(-50%,-50%) scale(2.4)', opacity: 0 }
+    { transform: 'translate(-50%,-50%) scale(.9)', opacity: .5 },
+    { transform: 'translate(-50%,-50%) scale(1.6)', opacity: 0 }
   ], { duration: 700, delay: tSello + 330, easing: 'cubic-bezier(.1,.7,.3,1)', fill: 'forwards' });
-  anima(intro, [
-    { transform: 'translate(0,0)' }, { transform: 'translate(-7px,5px)' }, { transform: 'translate(6px,-4px)' },
-    { transform: 'translate(-3px,2px)' }, { transform: 'translate(0,0)' }
-  ], { duration: 220, delay: tSello + 330 });
+
 
   // 3. Salida: el sello vuela al logo y las bandas se van hacia arriba
   var tSalida = tSello + 1050;

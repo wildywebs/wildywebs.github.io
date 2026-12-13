@@ -210,7 +210,7 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 .con-intro .intro-portada { display: block; position: fixed; inset: 0; z-index: 100; overflow: hidden; cursor: pointer; }
 .con-intro .cabecera .marca img { visibility: hidden; }
 .banda { position: absolute; inset: 0; transform: translateY(calc(100% + 80px)); }
-.banda .cresta { position: absolute; left: 0; width: 200%; max-width: none; height: 60px; animation: ondea 1.4s linear infinite; }
+.banda .cresta { position: absolute; left: 0; width: 200%; max-width: none; height: 60px; animation: ondea 3.2s linear infinite; }
 .banda .cresta.arriba { top: -59px; }
 .banda .cresta.abajo { bottom: -59px; transform: scaleY(-1); animation-name: ondea-abajo; }
 .banda .cresta path { fill: currentColor; }
@@ -219,7 +219,7 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 .banda .palabra {
   position: absolute; top: 5vh; left: 0; margin: 0; white-space: nowrap;
   font-family: var(--display); font-size: clamp(72px, 21vh, 230px); line-height: 1;
-  animation: desliza 7s linear infinite;
+  animation: desliza 18s linear infinite;
 }
 .banda:nth-child(even) .palabra { animation-direction: reverse; }
 @keyframes desliza { from { transform: translateX(0); } to { transform: translateX(-50%); } }
@@ -233,7 +233,7 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
   transform: translate(-50%, -50%); opacity: 0;
 }
 .intro-sello img { display: block; width: 100%; height: 100%; }
-.intro-anillo { border: 8px solid var(--rojo); border-radius: 50%; }
+.intro-anillo { border: 4px solid var(--rojo); border-radius: 50%; }
 .intro-saltar {
   position: absolute; right: 16px; bottom: 16px; z-index: 2; padding: 10px 16px; border: 0; border-radius: 99px;
   background: var(--negro); color: var(--crema); font: 600 14px var(--texto); cursor: pointer;
