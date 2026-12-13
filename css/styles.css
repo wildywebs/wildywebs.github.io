@@ -9,9 +9,9 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Nunito";
-  src: url("../fonts/nunito-var.woff2") format("woff2");
-  font-weight: 200 1000;
+  font-family: "Fredoka";
+  src: url("../fonts/fredoka-var.woff2") format("woff2");
+  font-weight: 300 700;
   font-display: swap;
 }
 
@@ -26,7 +26,7 @@
   --crema-texto: #DAD5CC;    /* texto secundario sobre negro */
   --tinta-suave: #4A4740;    /* texto secundario sobre crema */
   --display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
-  --texto: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --texto: "Fredoka", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ancho: 1240px;
   --margen: clamp(20px, 4vw, 32px);
 }
@@ -40,7 +40,8 @@ body {
   color: var(--negro);
   font-family: var(--texto);
   font-size: 18px;
-  line-height: 1.55;
+  line-height: 1.6;
+  font-weight: 450;
 }
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; text-underline-offset: 0.25em; text-decoration-thickness: 2px; }
@@ -239,5 +240,5 @@ h2.display { font-size: clamp(42px, 6vw, 84px); margin-bottom: 0.6em; }
 }
 
 /* Palabras clave: en rojo y algo más gruesas */
-mark { background: none; color: var(--rojo-tinta); font-weight: 750; }
+mark { background: none; color: var(--rojo-tinta); font-weight: 600; }
 .oscuro mark { color: var(--rojo-claro); }
