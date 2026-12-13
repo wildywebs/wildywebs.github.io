@@ -1,5 +1,5 @@
 /* Wild Web · estilos
-   Paleta del sello: rojo #D3141C, negro #141414, beige #ECE1CC (sin blanco puro).
+   Paleta del sello: rojo #D3141C, negro #141414, beige #E0CFAE (sin blanco puro).
    Rojo sobre negro no llega a contraste AA: en fondo negro el rojo es solo decorativo. */
 
 @font-face {
@@ -21,8 +21,8 @@
   --rojo-claro: #FF6B6F;     /* solo para texto rojo sobre negro (5,3:1) */
   --negro: #141414;
   --gris: #2A2A2A;
-  --crema: #ECE1CC;
-  --rojo-tinta: #B5111A;     /* texto rojo pequeño sobre beige (5,3:1) */
+  --crema: #E0CFAE;
+  --rojo-tinta: #A50F16;     /* texto rojo pequeño sobre beige (5,1:1) */
   --crema-texto: #DAD5CC;    /* texto secundario sobre negro */
   --tinta-suave: #4A4740;    /* texto secundario sobre crema */
   --display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
