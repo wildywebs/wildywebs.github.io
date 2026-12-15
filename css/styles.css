@@ -251,3 +251,14 @@ mark { background: none; color: var(--rojo-tinta); font-weight: 600; }
   .pie ul a { display: inline-block; padding-block: 10px; }
 }
 @media (max-width: 350px) { .menu a { font-size: 12.5px; padding: 10px 3px; } }
+
+/* Sobre mí: foto de Pablo con el sello como pegatina */
+.foto-pablo { position: relative; max-width: 420px; margin: 0 24px 24px 0; }
+.foto-pablo .retrato { display: block; width: 100%; height: auto; border-radius: 28px; border: 3px solid var(--negro); }
+.foto-pablo .pegatina { position: absolute; right: -24px; bottom: -24px; width: 34%; height: auto; background: var(--crema); border-radius: 50%; animation: giro 60s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .foto-pablo .pegatina { animation: none; } }
+.detras { display: flex; align-items: center; gap: 20px; max-width: 620px; margin: 0 0 40px; }
+.detras .busto { flex: none; width: 112px; height: 112px; border-radius: 50%; border: 3px solid var(--negro); object-fit: cover; }
+.detras p { margin: 0 0 6px; }
+.detras .antetitulo { margin-bottom: 4px; }
+@media (max-width: 420px) { .detras { gap: 16px; } .detras .busto { width: 88px; height: 88px; } }
